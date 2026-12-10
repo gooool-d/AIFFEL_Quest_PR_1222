@@ -1,2 +1,35 @@
 # AIFFEL_Quest_LLM
-아이펠 LLM 엔지니어 2기 퀘스트 레포지토리
+
+아이펠 LLM 엔지니어 2기 과정에서 수행하는 퀘스트(프로젝트)를 모아 두는 레포지토리입니다.
+
+- 모듈별 폴더(DL·NLP·LLM·Python) 안에 퀘스트마다 폴더를 둡니다.
+- 각 퀘스트 폴더의 README.md 에는 PRT(Peer Review Template)를 넣어 코드 리뷰를 기록합니다.
+
+## 레포지토리 구조
+
+```bash
+AIFFEL_Quest_LLM
+├── DL # 머신러닝과 딥러닝(Deep Learning) 기초 모듈의 퀘스트
+│   └── DL01
+│       └── README.md
+├── NLP # 자연어 처리(Natural Language Processing) 기초 모듈의 퀘스트
+│   ├── NLP01
+│   │   └── README.md
+│   ├── NLP02
+│   │   └── README.md
+│   ├── NLP03
+│   │   └── README.md
+│   ├── NLP04
+│   │   └── README.md
+│   └── NLP05
+│       └── README.md
+├── LLM # LLM(Large Language Model) 모듈의 퀘스트
+│   ├── LLM01
+│   │   └── README.md
+│   ├── LLM02
+│   │   └── README.md
+│   └── LLM03
+│       └── README.md
+└── Python # 파이썬 모듈의 퀘스트
+    └── README.md
+```
